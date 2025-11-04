@@ -32,7 +32,7 @@ The shader asset is a small fire that kills the blind men this fire is visible w
 
 The Segments and joints connect until collision with a wall in which case they break apart increasing the difficultly as punishment for the player going to fast.
 
-The RayCast is just used as traps that stop the group of blind men from going through their path as they detect the collision.
+The RayCast is just used as traps that stop the group of blind men from going through their path as they detect the collision this is done by increasing the speed making the men faster the laser will also stop exactly where the segments intersect the laser showing where the lasers are being passed through.
 
 The shader is very simple it is just pulling from a script in a seperate scene to find the color value and texture that it has I have also connected a shader for the gradient over time  from red to orange.
 Raycast I oringally had it set up to detect if a player had crossed a certain area but after realizing in this game the only moving thing that might interact with it would be the player instead I just made it that any collision would set it off so once the RayCast2D detected a collision area it would automatically make it so that the player would be sent to the lose screen after entering the collision area.
