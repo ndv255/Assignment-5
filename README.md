@@ -1,4 +1,4 @@
-# Assignment-5
+# Assignment-5 File Name:(new)
 
 This was a super simple game That I made It is called Blind men On Ice I made the movement for the chains very smooth and it would continue even after the input has stopped just with momentum. There is walls and deadly traps The walls seperate the  blind men and they can't get back together avoid doing this as it makes the game harder. The goal of this game is to get the blind men to a green win zone while avoiding all of the traps and walls along the way. Controls are just arrow keys to move up down left and right.
 
