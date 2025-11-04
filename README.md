@@ -24,13 +24,13 @@ Part 2 - Physics & Joints (3.5 points)
 • Player interaction working - same as before player collision and collision for the traps that take you to the lose menu
 Part 3 - Raycasting (3.5 points)
 • Raycast correctly implemented - Done
-• Visual laser beam - done also the laser beam changes colors when something crosses over it although this is not seen in game because it takes you to the lose menu
-• Player detection working - yes once a player has been detected it forces the scene to chan
+• Visual laser beam - done also the laser beam changes colors when something crosses over it
+• Player detection working - yes it also updates the position of the laser end depending on where the player is intercepting 
 • Alarm system functional - the alarm system ends the game is the blind men are caught before reaching the green area
 
 The shader asset is a small fire that kills the blind men this fire is visible when the game is played through
 
-The Segments and joints connect until collision with a wall in which case they break apart increasing the difficultly as punishment for the player going to fast.
+The Segments and joints connect until collision with a wall in which case they break apart increasing the difficultly as punishment for the player going to fast or running through the laser.
 
 The RayCast is just used as traps that stop the group of blind men from going through their path as they detect the collision this is done by increasing the speed making the men faster the laser will also stop exactly where the segments intersect the laser showing where the lasers are being passed through.
 
