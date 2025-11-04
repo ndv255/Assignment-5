@@ -1,0 +1,19 @@
+[gd_scene load_steps=5 format=3 uid="uid://j4ox5ipxoyvj"]
+
+[ext_resource type="Texture2D" uid="uid://dnab88ttfgmif" path="res://particle.png" id="1_ah5qx"]
+[ext_resource type="Shader" uid="uid://bm2vl4fmo127n" path="res://custom_particle.gdshader" id="2_ispy0"]
+[ext_resource type="Script" uid="uid://c6p0totdvsuko" path="res://ParticleController.cs" id="3_ispy0"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ispy0"]
+shader = ExtResource("2_ispy0")
+shader_parameter/wave_intensity = 0.12
+shader_parameter/color_start = Color(1, 0.5, 0, 1)
+shader_parameter/color_end = Color(1, 0, 0.5, 1)
+shader_parameter/wave_speed = 3.0
+shader_parameter/wave_freq = 10.0
+
+[node name="GPUParticles2D" type="GPUParticles2D"]
+texture = ExtResource("1_ah5qx")
+trail_lifetime = 4.76
+process_material = SubResource("ShaderMaterial_ispy0")
+script = ExtResource("3_ispy0")

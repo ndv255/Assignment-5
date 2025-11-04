@@ -1,0 +1,34 @@
+[gd_scene load_steps=5 format=3 uid="uid://de5kkrxhkbmpl"]
+
+[ext_resource type="Script" uid="uid://cdwdix68upn8i" path="res://LaserDetector.cs" id="1_eho3r"]
+[ext_resource type="Script" uid="uid://bj84jgf765mv2" path="res://Player.cs" id="1_ygksv"]
+[ext_resource type="Texture2D" uid="uid://blqanr2op3koj" path="res://icon.svg" id="3_wnml6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uds5p"]
+size = Vector2(130, 126)
+
+[node name="LaserScene" type="Node2D"]
+
+[node name="LaserDetector" type="Node2D" parent="."]
+position = Vector2(98, 227)
+script = ExtResource("1_eho3r")
+
+[node name="RayCast2D" type="RayCast2D" parent="LaserDetector"]
+target_position = Vector2(846, -1)
+script = ExtResource("1_eho3r")
+
+[node name="Line2D" type="Line2D" parent="LaserDetector"]
+points = PackedVector2Array(250, 49)
+width = 100.0
+script = ExtResource("1_eho3r")
+
+[node name="Player" type="CharacterBody2D" parent="."]
+position = Vector2(378, 340)
+script = ExtResource("1_ygksv")
+
+[node name="Sprite2D" type="Sprite2D" parent="Player"]
+texture = ExtResource("3_wnml6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player"]
+position = Vector2(-1, 0)
+shape = SubResource("RectangleShape2D_uds5p")

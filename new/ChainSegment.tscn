@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://k6n626dgytp8"]
+
+[ext_resource type="Texture2D" uid="uid://ckpq6ij7rb5aq" path="res://e849dee2-2a30-4bb2-9893-f0aa517100d7.png" id="1_kida2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iaxsh"]
+size = Vector2(27, 26)
+
+[node name="ChainSegment" type="RigidBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-7.6293945e-06, -7.6293945e-06)
+scale = Vector2(0.024414059, 0.024414059)
+texture = ExtResource("1_kida2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_iaxsh")
+
+[node name="Camera2D" type="Camera2D" parent="."]
